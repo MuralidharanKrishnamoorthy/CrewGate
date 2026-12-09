@@ -1,0 +1,8 @@
+.env
+__pycache__/
+.DS_Store
+
+.venv/
+output/
+audit_log.jsonl
+knowledge/user_preference.txt
